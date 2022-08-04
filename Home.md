@@ -15,24 +15,50 @@
 # 3. todo-common 模块
 todo-common模块是一些通用模块，通过对现有技术的一些封装来支持快速开发应用的目的。
 
-## 3.1 子模块介绍
+## 3.1 子模块全览
 | #   | 名称 |  用途   |
 |-----|--|-----|
-|     | common-core	 |   核心通用模块  |
-|     | common-crawler	 |  爬虫   |
-|     | common-debezium	 |  数据同步   |
-|     | common-domain	 |  DDD领域封装   |
-|     | common-encryption	 |  对称加密、非对称加密和哈希   |
-|     |common-jpa  |  JPA模块   |
-|     | common-kafka |  KAFKA模块    |
-|     | common-log |  日志统一   |
-|     | common-rabbitmq |  RabbitMQ封装   |
-|     | common-redis |  Redis封装   |
-|     | common-socket |  Socket封装，目前只封装了gRPC，TODO：UDP封装（使用Netty）    |
-|     | common-web |  基于Spring boot的Web封装   |
+|  1   | common-core	 |   核心通用模块  |
+|  2  | common-crawler	 |  爬虫   |
+|  3   | common-debezium	 |  数据同步   |
+|  4   | common-domain	 |  DDD领域封装   |
+|  5   | common-encryption	 |  对称加密、非对称加密和哈希   |
+|  6   | common-jpa  |  JPA模块   |
+|  7   | common-kafka |  KAFKA模块    |
+|  8   | common-log |  日志统一   |
+|  9   | common-rabbitmq |  RabbitMQ封装   |
+|  10   | common-redis |  Redis封装   |
+|  11   | common-socket |  Socket封装，目前只封装了gRPC，TODO：UDP封装（使用Netty）    |
+|  12   | common-web |  基于Spring boot的Web封装   |
+
+## 3.2 common-core
+
+## 3.3 common-crawler
+
+## 3.4 common-debezium
+
+## 3.5 common-domain
+
+## 3.6 common-encryption
+
+## 3.7 common-jpa
+
+## 3.8 common-kafka
+
+## 3.9 common-log
+
+## 3.10 common-rabbitmq
+
+## 3.11 common-redis
+
+## 3.12 common-socket
+
+## 3.13 common-socket
+
+## 3.14 common-web
 
 # 4. 微服务与DDD 实践
-## 4.1. 模式应用
+## 4.1. 模式列表
 1. 六边形架构/端口适配器
 2. CQRS(命令与查询职责分离)
 3. DDD 子域划分
