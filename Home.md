@@ -1,7 +1,7 @@
-# todo list 
+# 1. todo list 
 这是一个Java后端练习项目。
 
-# 模块设计
+# 2. 模块设计
 | 编码              | 模块名     | 功能            |
 |-----------------|---------|---------------|
 | todo-common     | 通用      | 通用组件简单封装      |
@@ -12,10 +12,10 @@
 | todo-usercenter | 用户领域    | 用户领域          |
 | todo-task       | 任务领域    | 任务领域          |
 
-# todo-common 模块
+# 3. todo-common 模块
 todo-common模块是一些通用模块，通过对现有技术的一些封装来支持快速开发应用的目的。
 
-## 子模块介绍
+## 3.1 子模块介绍
 | #   | 名称 |  用途   |
 |-----|--|-----|
 |     | common-core	 |   核心通用模块  |
@@ -31,8 +31,8 @@ todo-common模块是一些通用模块，通过对现有技术的一些封装来
 |     | common-socket |  Socket封装，目前只封装了gRPC，TODO：UDP封装（使用Netty）    |
 |     | common-web |  基于Spring boot的Web封装   |
 
-### 微服务与DDD 实践
-#### 模式应用
+# 4. 微服务与DDD 实践
+## 4.1. 模式应用
 1. 六边形架构/端口适配器
 2. CQRS(命令与查询职责分离)
 3. DDD 子域划分
@@ -46,6 +46,8 @@ todo-common模块是一些通用模块，通过对现有技术的一些封装来
 11. Service Instance per Container
 12. Service Deployment
 13. Event Sourcing
+
+## 4.2. DDD 分包设计
 ```
 src
 ├───main
